@@ -1,26 +1,5 @@
-**목차**
 
-1. **Web Site와 Web Page**  
-   - Web Site란?  
-   - Web Page 언어 (HTML)  
-   - Web Page의 작동 (JavaScript)  
-   - 계산기 Web Page 만들기  
-
-2. **Web Site와 Web Page**  
-   - github.com  
-   - GitHub 가입  
-   - Repository 생성  
-   - Web Page Deploy  
-
-3. **GitHub로 Web Blog 만들기**  
-   - 블로그용 Repository 설정  
-   - Markdown으로 글 작성하기  
-   - GitHub Pages로 블로그 배포하기  
-   - 간단한 커스터마이징  
-
----
-
-**2. Web Site와 Web Page**
+**1. Web Site와 Web Page**
 
 ### github.com
 
